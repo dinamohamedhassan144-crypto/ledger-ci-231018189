@@ -1,7 +1,7 @@
 # Submission checklist
 
-- [ ] Public GitHub repository named `ledger-ci-241008872`
-- [ ] Student ID / Maintainer ID set to `241008872`
+- [ ] Public GitHub repository named `ledger-ci-231018189`
+- [ ] Student ID / Maintainer ID set to `231018189`
 - [ ] High-value threshold set to `600`
 - [ ] Dummy workflow ran successfully on `main`
 - [ ] `Protect Main` ruleset is Active
