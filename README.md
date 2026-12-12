@@ -87,7 +87,7 @@ The generated `REPORT.md` is intentionally ignored by Git and is uploaded by Git
 
 The assignment asks you to register a dummy workflow **before** creating the branch ruleset. This ZIP contains the final workflow, so follow this sequence when creating the GitHub repository:
 
-1. Create a **Public** empty repository named `ledger-ci-241008872` on GitHub. Do not add a README, license, or `.gitignore` on GitHub.
+1. Create a **Public** empty repository named `ledger-ci-231018189` on GitHub. Do not add a README, license, or `.gitignore` on GitHub.
 2. On your Ubuntu machine, extract this ZIP and enter the project directory.
 3. Before the first push, temporarily replace `.github/workflows/ci.yml` with the dummy workflow shown below.
 4. Commit and push that dummy workflow to `main`.
