@@ -124,7 +124,7 @@ Example commands for the bootstrap stage (run inside the extracted project folde
 git init -b main
 git add .gitignore .github/workflows/ci.yml
 git commit -m "Bootstrap repository and register ledger-ci-gate"
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/ledger-ci-241008872.git
+git remote add origin https://github.com/YOUR_GITHUB_USERNAME/ledger-ci-231018189.git
 git push -u origin main
 ```
 
